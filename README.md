@@ -2,13 +2,16 @@
 
 **张译轩 / Zhang Yixuan 的个人技术档案索引**
 
-官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz)
+官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz) · [张译轩 GitHub 个人主页](https://github.com/zhangyixuan1122) · [科创成果档案](https://github.com/zhangyixuan1122/innovation-portfolio)
 
 ## 关于 ZYX Lab
 
 ZYX Lab 是张译轩个人科技创新实践的公开技术入口。张译轩是保定三中科技队队长、学生会宣传部部长与高中生科技创新实践者，持续关注 AI、航空航天、机器人和智能系统。
 
 ## 公开项目索引
+
+- [ThinkBridge](https://github.com/zhangyixuan1122/ThinkBridge)：AI 私人导师、CRP 共同推理与独立学习验证
+- [AI Materials Education｜智材学伴](https://github.com/zhangyixuan1122/AI-Materials-Education)：AI 与材料科学探究式学习公开项目概况
 
 - [AI Resource Manager](https://github.com/zhangyixuan1122/ai-resource-manager)：面向月球/火星基地的 AI 资源管家系统
 - [Lunar / Mars Habitat AI](https://github.com/zhangyixuan1122/lunar-mars-habitat-ai)：深空基地场景说明
