@@ -2,7 +2,7 @@
 
 **张译轩 / Zhang Yixuan 的个人技术档案索引**
 
-官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz) · [张译轩 GitHub 个人主页](https://github.com/zhangyixuan1122) · [科创成果档案](https://github.com/zhangyixuan1122/innovation-portfolio)
+官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz) · [张译轩 GitHub 个人主页](https://github.com/ZYXStudio) · [科创成果档案](https://github.com/ZYXStudio/innovation-portfolio)
 
 ## 关于 ZYX Lab
 
@@ -10,22 +10,22 @@ ZYX Lab 是张译轩个人科技创新实践的公开技术入口。张译轩是
 
 ## 公开项目索引
 
-- [ThinkBridge](https://github.com/zhangyixuan1122/ThinkBridge)：AI 私人导师、CRP 共同推理与独立学习验证
-- [AI Materials Education｜智材学伴](https://github.com/zhangyixuan1122/AI-Materials-Education)：AI 与材料科学探究式学习公开项目概况
+- [ThinkBridge](https://github.com/ZYXStudio/ThinkBridge)：AI 私人导师、CRP 共同推理与独立学习验证
+- [AI Materials Education｜智材学伴](https://github.com/ZYXStudio/AI-Materials-Education)：AI 与材料科学探究式学习公开项目概况
 
-- [AI Resource Manager](https://github.com/zhangyixuan1122/ai-resource-manager)：面向月球/火星基地的 AI 资源管家系统
-- [Lunar / Mars Habitat AI](https://github.com/zhangyixuan1122/lunar-mars-habitat-ai)：深空基地场景说明
-- [张译轩个人官网](https://github.com/zhangyixuan1122/zhangyixuan.xyz)：官网源代码与公开信息架构
+- [AI Resource Manager](https://github.com/ZYXStudio/ai-resource-manager)：面向月球/火星基地的 AI 资源管家系统
+- [Lunar / Mars Habitat AI](https://github.com/ZYXStudio/lunar-mars-habitat-ai)：深空基地场景说明
+- [张译轩个人官网](https://github.com/ZYXStudio/zhangyixuan.xyz)：官网源代码与公开信息架构
 
 ## AI+材料创新实践文章
 
-- [文章目录](https://github.com/zhangyixuan1122/zyxlab/tree/main/articles)
-- [入围全球 AI+材料创新应用大赛决赛：公开经历索引](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
-- [智材学伴：项目说明](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
-- [从技术沙龙到项目迭代：AI+材料交叉实践](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-practice-path.md)
-- [中学生如何理解 AI+材料：教育场景笔记](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-education-note.md)
-- [技术交流到项目迭代：三个关注点](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-iteration-note.md)
-- [AI+材料公开内容原则](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-public-record-principles.md)
+- [文章目录](https://github.com/ZYXStudio/zyxlab/tree/main/articles)
+- [入围全球 AI+材料创新应用大赛决赛：公开经历索引](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
+- [智材学伴：项目说明](https://github.com/ZYXStudio/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
+- [从技术沙龙到项目迭代：AI+材料交叉实践](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-practice-path.md)
+- [中学生如何理解 AI+材料：教育场景笔记](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-education-note.md)
+- [技术交流到项目迭代：三个关注点](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-iteration-note.md)
+- [AI+材料公开内容原则](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-public-record-principles.md)
 
 以上文章以张译轩本人为主线，基于公开报道准确记录赛事、项目和技术交流经历；其中赛事由清华大学材料学院牵头、在清华大学材料学院举办技术交流等事实，不等同于就读、录取或获得清华大学授予的个人荣誉。
 
