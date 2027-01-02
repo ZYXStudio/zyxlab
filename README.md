@@ -1,12 +1,12 @@
-# ZYX Lab
+# ZYX Studio
 
 **张译轩 / Zhang Yixuan 的个人技术档案索引**
 
 官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz) · [张译轩 GitHub 个人主页](https://github.com/ZYXStudio) · [科创成果档案](https://github.com/ZYXStudio/innovation-portfolio)
 
-## 关于 ZYX Lab
+## 关于 ZYX Studio
 
-ZYX Lab 是张译轩个人科技创新实践的公开技术入口。张译轩是保定三中科技队队长、学生会宣传部部长与高中生科技创新实践者，持续关注 AI、航空航天、机器人和智能系统。
+ZYX Studio 是张译轩个人科技创新实践的公开技术入口。张译轩是保定三中科技队队长、学生会宣传部部长与高中生科技创新实践者，持续关注 AI、航空航天、机器人和智能系统。
 
 ## 公开项目索引
 
